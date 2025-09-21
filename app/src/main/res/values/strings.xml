@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Shree Hanuman Chalisa</string>
+    <string name="zerotime">0:00 </string>
+    <string name="sundar_kand">सुन्दर काण्ड</string>
+    <string name="bajrangban">बजरंग बाण</string>
+    <string name="mantra">मंत्र</string>
+    <string name="hanumanstaka">संकट मोचन हनुमानाष्टक</string>
+    <string name="aarti">आरती</string>
+    <string name="splash_img">splash_img</string>
+    <string name="shree_hanuman_chalisa_marathi">श्री हनुमान चालीसा</string>
+
+    <string name="interstialadid1">"interstial_ad_id"</string>
+    <string name="interstialadid2">"interstial_ad_id 2"</string>
+    <string name="Appid">"Admob_App_id"</string>
+    <string name="banner_ad_id">"banner_ad_id"</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="default_web_client_id">"default_web_client_id"</string>
+
+
+</resources>
